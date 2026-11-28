@@ -3,7 +3,7 @@
 Code to build and test the Twist CGP 500 bp BED v1.0.1, and the results of the DNAnexus job that ran it.
 
 - Jira: [DI-4390](https://cuhbioinformatics.atlassian.net/browse/DI-4390) (epic DI-3197, Atlas solid cancer pipeline)
-- Confluence: _link to the controlled file page_
+- Confluence: [controlled file page](https://cuhbioinformatics.atlassian.net/wiki/spaces/DV/pages/4888887298)
 - Previous version: `GCF_000001405.40_GRCh38.p14_genomic_2024_08.twist_cgp_mane.exons_500bp_v1.0.0.bed` (DI-4357)
 
 ## What the file is
